@@ -72,7 +72,7 @@ I'm an Aspiring **Front-End Developer** with a strong focus on **Architectural D
 ### Backend
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,php,java,python,js,ts,nodejs,kotlin&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=html,css,php,java,python,js,ts,nodejs,kotlin,go&theme=dark" />
   </a>
 </p>
 
