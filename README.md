@@ -49,7 +49,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Aspiring **Front-End Developer** with a strong focus on **Architectural Design**, **PHP, HTML, CSS, Flutter, JS**, and engineering systems designed to scale. I believe great software starts with great foundations — and that consistency in life translates directly into consistency in code.
+I'm a **Software Developer** with a strong focus on **Architectural Design**, **PHP, HTML, CSS, Flutter, JS**, and engineering systems designed to scale. I believe great software starts with great foundations — and that consistency in life translates directly into consistency in code.
 
 - 🌱 Learning **System Design & Distributed Systems** to architect high-availability backends with PHP
 - 🏛️ Strong advocate for **Clean Architecture** — separation of concerns, testability, and maintainability by design
