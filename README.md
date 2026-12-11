@@ -56,7 +56,6 @@ I'm a **Software Developer** with a strong focus on **Architectural Design**, **
 - 💬 Ask me about **Front-End Development, PHP Architecture, and Scalable API Design**
 - 🎯 **2026 Goal:** Transition into a Junior Front-End role focusing on scalable Architectures and System Design
 - ⚡ I thrive on consistency — my days start with a **workout/arcade** and wind down deep-diving into **Deep Learning**
-- ✉️ **seanroger21@gmail.com**
 
 ---
 
