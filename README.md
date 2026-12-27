@@ -144,7 +144,7 @@ I'm a **Software Developer** with a strong focus on **Architectural Design**, **
 ![Python](https://img.shields.io/badge/Python-100%25-3776AB?style=flat-square&logo=python&logoColor=white)
 ---
 
-###  [Rouzsean POS System](https://github.com/SeanRoger1007/Rouzsean-pos-system)
+###  [Rouzsean POS System](https://github.com/SeanRoger1007/Rouzsean-pos-flutter)
 > A Personal Point of Sales System, A localized, data-efficient POS engine developed to handle transactional ledgers, real-time inventory management, and automated sales reporting for small-scale merchants. Built with an offline-first architecture to guarantee zero-latency transaction stability and reliable local data persistence. 
 
 **Tech:** Java · Kotlin 
@@ -155,7 +155,7 @@ I'm a **Software Developer** with a strong focus on **Architectural Design**, **
 - Clean, intuitive, and highly responsive mobile interface designed for fast-paced retail and checkout environments
 - Offline-first database integration using Room DB / SQLite for secure transaction and inventory tracking   
 
-[![View Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SeanRoger1007/Rouzsean-pos-system)
+[![View Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SeanRoger1007/Rouzsean-pos-flutter)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
